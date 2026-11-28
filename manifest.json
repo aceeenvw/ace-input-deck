@@ -1,16 +1,12 @@
 {
-    "display_name": "\u22B9 ACE INPUT DECK \u22B9",
+    "display_name": "⊹ ACE INPUT DECK ⊹",
     "loading_order": 20,
-    "requires": [],
-    "optional": [],
-    "js": "dist/index.js",
-    "css": "",
+    "js": "index.js",
+    "css": "style.css",
     "author": "aceenvw",
-    "version": "1.0.5",
-    "homePage": "https://github.com/aceeenvw/ace-input-deck",
+    "version": "2.0.0",
+    "minimum_client_version": "1.18.0",
+    "license": "AGPL-3.0-or-later",
     "auto_update": true,
-    "i18n": {
-        "en-us": "i18n/en-us.json",
-        "ru-ru": "i18n/ru-ru.json"
-    }
+    "homePage": "https://github.com/aceeenvw/ace-input-deck"
 }
